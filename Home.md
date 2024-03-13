@@ -17,7 +17,7 @@ Features:
 </pre>
 
 
-Here you can see a quick glanse of the "terminal" portfolio website (which was the passion project eventually).
+Here you can see a quick glance of the "terminal" portfolio website (which was the passion project eventually).
 <img src="https://github.com/ngmeijer/PortfolioWebsite/assets/58357808/999e056b-a513-4301-94d8-83031c35b726" width="550" height="288">
 
-[This](https://www.youtube.com/watch?v=4FasdHgB148) takes you to a full demo of the website, or try it yourself [here](https://nilsmeijer.com/Terminal.html)
+[This](https://www.youtube.com/watch?v=4FasdHgB148) takes you to a full demonstration of the website, or try it yourself [here](https://nilsmeijer.com/Terminal.html)
