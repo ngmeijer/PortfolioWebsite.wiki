@@ -4,6 +4,10 @@ This repository contains 2 of my portfolio websites. Why 2? One of them is more 
 
 The passion project was initially planned to be my only portfolio website. However, while doing user tests during development I quickly dsicovered that people that are not as familiar with the command line/terminal found it very difficult to navigate. It would cost too much time (if even possible at all) to adjust to that, so I decided to create a 2nd, more straightforward website. I still continued with the terminal concept as well, so it would result in a nice portfolio piece and because I enjoyed iterating on the concept.
 
+Main website: https://nilsmeijer.com/Portfolio.html
+Terminal website: https://nilsmeijer.com/Terminal.html
+Demonstration of terminal website: https://www.youtube.com/watch?v=4FasdHgB148
+
 <pre>
 Timeframe: December 2023 / January 2024
 Team size: 1
@@ -21,6 +25,3 @@ Here you can see a quick glance of the "terminal" portfolio website (which was t
 
 This is a screenshot of my main portfolio website.
 ![image](https://github.com/ngmeijer/PortfolioWebsite/assets/58357808/479c7618-3943-438a-9e79-f4088d6f0af3)
-
-
-[This](https://www.youtube.com/watch?v=4FasdHgB148) takes you to a full demonstration of the website, or try it yourself [here](https://nilsmeijer.com/Terminal.html)
